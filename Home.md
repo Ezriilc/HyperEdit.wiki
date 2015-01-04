@@ -14,3 +14,5 @@ The following is in the Beta builds
 - Re-added the Copy To Kerbin planet editor button (it got lost in the giant UI overhaul).
 - Save window positions after you close them, so they open in the same spot.
 - Disallow multiple windows of the same type (after the UI overhaul, you could open 50 HyperEdit windows, heh).
+- Call onVesselSOIChanged (internal API).
+- Fix resource draining when misc editor window is open (thanks to the user who reported).
